@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .edad {
+            display: flex;
+            padding: 20px;
+        }
+        .edad input {
+            margin-left: 20px;
+        }
+        button {
+            margin-left: 20px;
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div class="edad">
+        <label>Cuantos años tienes?</label>
+        <input id="inputedad" type="number">
+        <button id="boton">Entrar</button>
+    </div>
+    <div class="mayor, menor" id="aparecer">
+        ...
+    </div>
+    <script>
+
+        let input = document.querySelector("#inputedad")
+        console.log(input)
+
+        //seleccionamos el botón en el documento
+        let boton = document.querySelector("#boton")
+        // imprimimos en la consola la variable "boton"
+        console.log(boton)
+
+        const mayor = document.querySelector(".mayor");
+        console.log(mayor);
+
+
+
+        // añadimos evento click al boton con function
+        boton.addEventListener("click", controlclick)
+        function controlclick(){ //creamos la función controlclick
+            console.log("Click") //saldrá en la consla "click" cuando hagamos click al botón
+            let edad = input.value //
+            console.log(edad)
+            const aparecer=document.querySelector("#aparecer");
+            
+            
+            aparecer.innerHTML=edad
+            if (edad >= 18 ){
+                
+            }
+
+        }
+
+        console.log()
+        //leemos el value del input y lo ponemos en la variable edad
+        //
+        //revisamos si edad es >=18 - if true = eres mayor de edad / else = eres menor de edad
+        //
+        //seleccionamos el div e imprimimos dentro del div el número introducido en el input
+        //
+        // si el numero imprimido en el div anterior es <18 saldrá en rojo else = saldrá en verde
+
+    </script>
+</body>
+</html>
